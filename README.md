@@ -1,9 +1,6 @@
 # Lab-Exercise---3---Hill-Cipher
 
-HILL CIPHER
-EX. NO: 3 AIM:
- 
-
+ ## AIM:
 IMPLEMENTATION OF HILL CIPHER
  
 ## To write a C program to implement the hill cipher substitution techniques.
@@ -113,7 +110,8 @@ return 0;
 ```
 
 ## OUTPUT
-<img width="372" height="240" alt="image" src="https://github.com/user-attachments/assets/bc2446c6-fbc2-4774-8164-4d5e19c10e9f" />
+<img width="580" height="377" alt="Screenshot 2026-12-06 194509" src="https://github.com/user-attachments/assets/542e6edd-1493-4dc0-a440-f2d3581b289a" />
+
 
 ## RESULT
 Thus, the Hill cipher encryption program was implemented successfully using C language.
