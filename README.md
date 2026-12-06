@@ -1,8 +1,6 @@
 # Lab-Exercise---3---Hill-Cipher
 
-HILL CIPHER
-EX. NO: 3 AIM:
- 
+## AIM:
 
 IMPLEMENTATION OF HILL CIPHER
  
