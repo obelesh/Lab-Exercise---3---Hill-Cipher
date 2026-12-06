@@ -113,7 +113,8 @@ return 0;
 ```
 
 ## OUTPUT
-<img width="372" height="240" alt="image" src="https://github.com/user-attachments/assets/bc2446c6-fbc2-4774-8164-4d5e19c10e9f" />
+<img width="580" height="377" alt="Screenshot 2026-12-06 194509" src="https://github.com/user-attachments/assets/b5a6970f-95c5-4f12-bc31-786700fe5c7c" />
+
 
 ## RESULT
 Thus, the Hill cipher encryption program was implemented successfully using C language.
